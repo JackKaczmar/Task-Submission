@@ -1,0 +1,48 @@
+An algorithm that asks a user to enter a positive number repeatedly until the user enters a zero value, then determines and outputs the largest ofthe numbers that were entered:
+
+create variable called "largest" and makes it's value 0
+request positive number from user
+store user input into variable called "input"
+if "input" is greater than "largest"
+	store the value of "input" in "largest"
+	request positive number from user
+when "input" is equal to 0
+	print out "largest"
+
+
+
+An algorithm that requests a user to input their name and then stores their name in a variable called first_name. Subsequently, the algorithm should print out first_name along with the phrase “Hello, World”:
+
+request the users name
+store users input in "first_name"
+print out "first_name"
+print out "Hello, World”
+
+
+
+An algorithm that reads an arbitrary number of integers and then returns their arithmetic average.
+
+create arbitrary number of intergers
+calculate average by summing all number together and then dividing by the total number of numbers
+print average
+
+
+
+An algorithm that reads a grocery list and prints out the products (in alphabetical order) that are still left to buy:
+
+create grocery list
+calculate the alphabetical order of items on the grocery list and store it in varibale called "sorted_list"
+print out "sorted_list"
+
+
+
+An algorithm for the flowchart on the following page(11):
+
+START
+get user input for an interger and store it in variable called "X"
+get user input for an interger and store it in variable called "Y"
+calculate the sum of "X" and "Y" and stor it in varibale called "S"
+calculate "S" divided by 2 and store it in variable called "A"
+calculate "X" multiplied by "Y" and store it in variable called "P"
+print out "S" "A" "P"
+END
